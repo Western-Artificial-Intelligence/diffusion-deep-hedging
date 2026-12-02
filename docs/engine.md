@@ -1,6 +1,6 @@
 # P&L engine: accounting rules
 
-**Status:** Rules written by Ansh (Dev 3) and reviewed by Ethan, November 24, 2026. Ethan builds the engine from these rules, and the three-step example below is its first test. Every number in the project passes through the engine, so every rule here gets a test. After the engine merges, changing a rule needs an entry in `docs/decisions.md`.
+**Status:** Rules written by Ansh (Dev 3) and reviewed by Ethan, November 24, 2026. Ethan and Ansh build the engine from these rules, and the three-step example below is its first test. Every number in the project passes through the engine, so every rule here gets a test. After the engine merges, changing a rule needs an entry in `docs/decisions.md`.
 
 ## Notation
 
